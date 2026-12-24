@@ -1,0 +1,246 @@
+{
+  "narration": "https://YOUR-DIRECT-FILE-URL/narration.wav",
+  "music": null,
+  "shots": [
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_001.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_002.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_003.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_004.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_005.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_006.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_007.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_008.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_009.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_010.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_011.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_012.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_013.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_014.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_015.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_016.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_017.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_018.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_019.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_020.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_021.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_022.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_023.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_024.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_025.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_026.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_027.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_028.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_029.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_030.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_031.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_032.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_033.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_034.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_035.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_036.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_037.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_038.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_039.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_040.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_041.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_042.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_043.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_044.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_045.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_046.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_047.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_048.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_049.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_050.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_051.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_052.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_053.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_054.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_055.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_056.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_057.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_058.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_059.mp4",
+      "duration": 8
+    },
+    {
+      "url": "https://YOUR-DIRECT-FILE-URL/shot_060.mp4",
+      "duration": 8
+    }
+  ]
+}
