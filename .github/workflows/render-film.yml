@@ -1,0 +1,47 @@
+name: Render MHKCLIPS Film
+on:
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Render first 3 shots only"
+        type: boolean
+        default: true
+      manifest_url:
+        description: "Optional direct HTTPS manifest URL (blank uses manifest.json)"
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Fetch optional manifest
+        env:
+          MANIFEST_URL: ${{ inputs.manifest_url }}
+        run: |
+          if [ -n "$MANIFEST_URL" ]; then
+            case "$MANIFEST_URL" in https://*) ;; *) echo "HTTPS required"; exit 1;; esac
+            curl --fail --location --retry 3 --max-time 120 "$MANIFEST_URL" -o manifest.json
+          fi
+      - name: Render film
+        env:
+          PREVIEW: ${{ inputs.preview }}
+        run: |
+          if [ "$PREVIEW" = "true" ]; then
+            python3 scripts/render.py --preview
+          else
+            python3 scripts/render.py
+          fi
+      - name: Upload video and QC report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mhkclips-render-${{ github.run_number }}
+          path: output/
+          if-no-files-found: warn
+          retention-days: 7
