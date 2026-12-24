@@ -1,0 +1,63 @@
+name: Auto-create MHKCLIPS Film (Free First)
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Film title (offline story template is designed for the 1,000-years-past story)"
+        required: true
+        default: "What If You Were Trapped 1,000 Years in the Past?"
+        type: string
+      preview:
+        description: "Create a 24-second three-scene test first"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: mhkclips-offline-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install free offline tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+          python3 -m pip install --user Pillow
+      - name: Run automated unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Build original story, narration and animation
+        env:
+          FILM_TOPIC: ${{ inputs.topic }}
+          PREVIEW: ${{ inputs.preview }}
+        run: |
+          if [ "$PREVIEW" = "true" ]; then
+            python3 scripts/offline_film.py --topic "$FILM_TOPIC" --preview
+          else
+            python3 scripts/offline_film.py --topic "$FILM_TOPIC"
+          fi
+      - name: Validate output media
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          report=json.loads(pathlib.Path("output/qc.json").read_text())
+          p=pathlib.Path(report["output"])
+          assert p.exists() and p.stat().st_size > 10000
+          streams=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-of","json",str(p)]))["streams"]
+          assert any(s["codec_type"]=="video" for s in streams)
+          assert any(s["codec_type"]=="audio" for s in streams)
+          expected=report["shot_count"]*8
+          assert abs(report["duration_seconds"]-expected)<2, report
+          print("Video/audio streams and duration passed",report)
+          PY
+      - name: Upload film and production files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mhkclips-auto-film-${{ github.run_number }}
+          path: output/
+          if-no-files-found: warn
+          retention-days: 7
